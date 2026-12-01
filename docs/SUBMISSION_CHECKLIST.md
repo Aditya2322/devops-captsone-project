@@ -12,7 +12,7 @@
 
 ## Final actions by the student
 
-- [ ] Upload the package's README, REPORT and docs contents to [the GitHub repository](https://github.com/axdy02/devops-capstone).
+- [ ] Upload the package's README, REPORT and docs contents to [the GitHub repository](https://github.com/Aditya2322/devops-capstone-project).
 - [ ] Open the report and evidence links from the repository's README after committing.
 - [ ] Upload **Capstone_Report.pdf** in the capstone PDF field on ZOSMA.
 - [ ] Submit **https://github.com/axdy02/devops-capstone** in the GitHub field.
