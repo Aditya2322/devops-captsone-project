@@ -15,7 +15,7 @@
 - [ ] Upload the package's README, REPORT and docs contents to [the GitHub repository](https://github.com/Aditya2322/devops-capstone-project).
 - [ ] Open the report and evidence links from the repository's README after committing.
 - [ ] Upload **Capstone_Report.pdf** in the capstone PDF field on ZOSMA.
-- [ ] Submit **https://github.com/axdy02/devops-capstone** in the GitHub field.
+- [ ] Submit **https://github.com/Aditya2322/devops-capstone-project** in the GitHub field.
 - [ ] Check that both submission fields show the expected submitted result.
 - [ ] Before the viva, start the required local services and port-forwards using the runbook.
 
